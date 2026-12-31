@@ -10,7 +10,7 @@
     var labelOnly = el.hasAttribute("data-contact-label");
     el.setAttribute("href", labelOnly ? plainMailto : auditMailto);
     if (labelOnly) {
-      el.textContent = email;
+      el.textContent = "Email us";
     }
   });
 
@@ -52,7 +52,9 @@
       "Google Maps",
       "ChatGPT",
       "Google AI Overviews",
-      "Perplexity"
+      "Gemini",
+      "Perplexity",
+      "Copilot"
     ];
     var index = 0;
     var full = platforms.textContent;
