@@ -2,7 +2,7 @@
   document.documentElement.classList.add("js");
 
   var config = window.NAMEDROP || {};
-  var email = config.contactEmail || "beckett@concors.com";
+  var email = config.contactEmail || "hello@namedropagency.com";
   var auditMailto = "mailto:" + email + "?subject=" + encodeURIComponent("Free visibility audit");
   var plainMailto = "mailto:" + email;
 
